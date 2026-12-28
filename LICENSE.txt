@@ -1,0 +1,96 @@
+Air Traffic Manager Freeware Licence v1.0
+Copyright (c) 2026 TheFerretsWheels. All rights reserved.
+
+1. What this licence covers
+
+"Software" means the original Air Traffic Manager code, installer scripts
+and other original materials released under this licence, including the
+Lua scripts that the Mission Editor embeds in DCS mission files. These
+terms apply to the Software in whole or in part, in its original form or
+as modified. Third-party material is dealt with in section 6.
+
+2. What you may do
+
+Subject to these conditions, the copyright holders grant you a worldwide,
+non-exclusive, royalty-free licence to use, copy, study, modify and share
+the Software for non-commercial purposes. For example, you may:
+
+- Fly single-player missions and host free multiplayer servers.
+- Create and share free missions and campaigns containing the scripts.
+- Fork the project, submit improvements and distribute free modifications.
+- Publish or stream gameplay, tutorials and reviews, including videos
+  and streams that earn advertising, sponsorship or subscription revenue.
+  This exception covers the media itself. It does not permit supplying
+  the Software or a mission containing it as a paid benefit.
+
+You may accept voluntary donations if nobody has to pay to obtain the
+Software, access the server or receive content containing the Software.
+Buying DCS modules or maps separately does not make a free mission paid.
+
+3. No sales, paid bundles or commercial use
+
+Unless you have prior written permission from the relevant copyright
+holders, you may not:
+
+- Sell, rent, license for a fee or otherwise charge for the Software or
+  any modified version, including by charging a download or access fee.
+- Include the Software in a paid product, service, campaign, mission,
+  mod pack, installer or training package, even if you describe the
+  Software as free, optional or a bonus.
+- Require payment, membership fees, a subscription, a donation or a
+  purchase to access the Software or a server or mission that uses it.
+- Use the Software commercially except as expressly allowed in section 2.
+
+These restrictions apply to embedded scripts as well as separate files.
+For example, you may share a free .miz containing Air Traffic Manager
+scripts. You may not sell that .miz or include it in a paid campaign.
+This licence does not claim ownership of your independent mission content.
+
+4. Attribution and redistribution
+
+Keep the copyright, attribution and licence notices intact. Include this
+licence with every copy you distribute. For a mission or campaign that
+only embeds the runtime scripts, keeping the notices and licence link in
+those scripts satisfies this requirement. No separate licence file needs
+to be added to the mission.
+
+Identify modified versions, describe the changes and credit the original
+project. Distribute the Software and modifications to it under this same
+licence. Do not imply that the original authors endorse your version.
+
+5. Contributions
+
+You retain ownership of your contributions. By intentionally submitting
+a contribution for inclusion in this project, you confirm you have the
+right to do so and grant the project maintainers and recipients permission
+to use, modify and share it under this licence.
+
+6. Third-party materials
+
+This licence grants no rights in third-party content. DCS World, Civil
+Aircraft Mod, Bell 206-L3, Yak-40 liveries, SignatureSounds recordings,
+fonts and other third-party assets remain subject to their respective
+owners' terms. See CREDITS.md and the accompanying third-party notices.
+Obtain any permissions you need before redistributing those materials.
+
+7. Warranty and liability
+
+The Software is provided as is, without warranty to the extent permitted
+by law. The authors and contributors do not guarantee compatibility,
+availability or error-free operation. Back up your missions before use.
+
+To the extent permitted by law, the authors and contributors accept no
+liability for losses resulting from use of the Software, including lost
+data, interrupted service or damage to mission files. Nothing in this
+licence excludes or limits liability that the law does not allow to be
+excluded or limited, or restricts any rights you have under applicable law.
+
+8. Permissions and termination
+
+If you breach these conditions, your permission under this licence ends.
+Stop using and distributing the Software unless permission is restored
+in writing. Rights not expressly granted are reserved. For exceptions,
+contact TheFerretsWheels through the project repository.
+
+Project: https://github.com/TheFerretsWheels/DCS_AirTrafficManager
+Licence: https://github.com/TheFerretsWheels/DCS_AirTrafficManager/blob/main/LICENSE.txt

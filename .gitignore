@@ -1,0 +1,41 @@
+/dist/
+/build/
+/.vscode/
+/AirTrafficManager/Audio/
+/AirTrafficManager/Airframes/
+/Downloads/
+/My Fixed Airframes/
+*.miz
+*.trk
+*.log
+*.bak
+*.old
+*.tmp
+*.zip
+*.rar
+*.7z
+*.wav
+*.ogg
+*.mp3
+*.dds
+*.edm
+Thumbs.db
+.DS_Store
+*.exe
+*.msi
+*.exe.sha256
+*.zip.sha256
+*.pfx
+*.p12
+*.key
+.env
+.env.*
+~$*
+/Manual/
+
+# Only the installer inputs are exceptions to the binary exclusions.
+!/Installer Assets/Aircraft/Bell_206-L3 AI.zip
+!/Installer Assets/Aircraft/Business_Yak40_skinpack1_rev2.7z
+!/Installer Assets/Aircraft/Yak-40 Adapted Liveries/*/*.dds
+!/Installer Assets/Sounds/SignatureSounds.Com+Air+Traffic+Snippets/SignatureSounds.Com Air Traffic Snippets/Air Traffic Control *.wav
+__MACOSX/

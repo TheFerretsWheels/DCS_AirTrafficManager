@@ -1,0 +1,17 @@
+# Keep Lua bytes identical to the verified mission payload on every checkout.
+*.lua -text whitespace=cr-at-eol,blank-at-eol,space-before-tab
+*.Lua -text whitespace=cr-at-eol,blank-at-eol,space-before-tab
+*.png binary
+*.ps1 text eol=crlf
+*.psd1 text eol=crlf
+*.md text eol=lf
+*.ico binary
+*.jpg binary
+*.ttf binary
+*.iss text eol=crlf
+*.json text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+Installer/Style/*-OFL.txt -whitespace
+"Installer Assets/**" binary
+*.pdf binary
